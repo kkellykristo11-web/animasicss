@@ -1,0 +1,68 @@
+body{
+    margin: 0;
+}
+.container{
+    background-image:url("hujan.jpg");
+    background-color: linear-gradient(white, blue);
+    height:600px;
+    width:100%;
+    background-size: cover;
+}
+.container div{
+    position:absolute;
+    height:50px;
+    width:50px;
+    
+}
+.container div:nth-child(1){
+    left:5%;
+    animation: animasi 5s infinite linear;
+}
+.container div:nth-child(2){
+    left:50%;
+    animation: animasi 3s infinite linear;
+}
+.container div:nth-child(3){
+    left:90%;
+    animation: animasi 4s infinite linear;
+}
+.container div:nth-child(4){
+    left:10%;
+    animation: animasi 7s infinite linear;
+}
+.container div:nth-child(5){
+    left:20%;
+    animation: animasi 9s infinite linear;
+}
+.container div:nth-child(6){
+    left:30%;
+    animation: animasi 5s infinite linear;
+}
+.container div:nth-child(7){
+    left:40%;
+    animation: animasi 2s infinite linear;
+}
+.container div:nth-child(8){
+    left:50%;
+    animation: animasi 3s infinite linear;
+}
+.container div:nth-child(9){
+    left:60%;
+    animation: animasi 4s infinite linear;
+}
+.container div:nth-child(10){
+    left:70%;
+    animation: animasi 8s infinite linear;
+}
+
+
+@keyframes animasi{
+    0%{
+        transform:translateY(0px) scale(250%);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(500px) scale(10%);
+        opacity:0;
+    }
+}
