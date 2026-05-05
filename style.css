@@ -2,7 +2,7 @@ body{
     margin: 0;
 }
 .container{
-    background-image:url("hujan.jpg");
+    background-image:url("rain.jpg");
     background-color: linear-gradient(white, blue);
     height:600px;
     width:100%;
